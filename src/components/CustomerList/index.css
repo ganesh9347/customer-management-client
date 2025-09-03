@@ -1,0 +1,35 @@
+.main-container{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    background-color:  #F9FAFB;
+}
+.heading{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+}
+.customer-container{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    border-radius: 30px;
+}
+.customer-heading{
+    margin: 10px;
+}
+.search-container{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+}
+.search-box{
+    height: 30px;
+    width: 150px;
+    margin-top: 30px;
+    margin-left: 55px;
+    border-radius: 10px;
+}
+.customer{
+    font-size: 30px;
+}
